@@ -2,17 +2,9 @@
 
 Aplicación Flutter de comercio electrónico para artesanías de Dolores Hidalgo. Incluye catálogo, búsqueda y categorías, carrito persistente, cupones, checkout simulado, cuentas locales, favoritos y visualización 3D/AR de productos compatibles.
 
-**Autora:** Lluvia Villanueva - GitHub: [Lluvia-18](https://github.com/Lluvia-18)
+**Autora:** Lluvia Villanueva 
 
-> Proyecto académico: los pagos y las cuentas son simulados. No procesa dinero real.
 
-## Aplicación terminada
-
-La pantalla principal presenta el catálogo de productos, filtros por categoría, búsqueda y acceso a carrito y perfil. Los productos con el icono de cubo disponen de visor 3D y, en un teléfono compatible, experiencia AR.
-
-<p align="center">
-  <img src="docs/images/tdd/app-final.png" alt="Tienda Talavera ejecutándose en Android" width="360">
-</p>
 
 ## Funcionalidades
 
@@ -50,7 +42,6 @@ Las reglas de negocio permanecen separadas de Flutter y de los adaptadores. Esto
 
 ## Desarrollo dirigido por pruebas
 
-Cada ciclo muestra una fase roja real en una copia aislada de evidencia y una fase verde con la implementación restaurada. El proyecto terminado nunca se dejó en estado de fallo.
 
 ### Ciclo 1 - Dinero y producto
 
@@ -151,6 +142,16 @@ Verifica filtros combinados, búsqueda sin distinguir mayúsculas, persistencia 
 ## Ejecución completa: 60 pruebas
 
 ![Ejecución completa de las 60 pruebas](docs/images/tdd/09-pruebas-completas-60.png)
+
+
+## Aplicación terminada
+
+La pantalla principal presenta el catálogo de productos, filtros por categoría, búsqueda y acceso a carrito y perfil. Los productos con el icono de cubo disponen de visor 3D y, en un teléfono compatible, experiencia AR.
+
+<p align="center">
+  <img src="docs/images/tdd/app-final.png" alt="Tienda Talavera ejecutándose en Android" width="360">
+</p>
+
 
 ## Ejecutar el proyecto
 
