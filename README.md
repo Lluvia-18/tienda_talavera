@@ -130,6 +130,7 @@ La pantalla principal presenta el catálogo de productos, filtros por categoría
   <img src="docs/images/tdd/app-final.png" alt="Tienda Talavera ejecutándose en Android" width="360">
 </p>
 
+<img width="471" height="1030" alt="image" src="https://github.com/user-attachments/assets/5fdd3a11-f822-40ca-8288-1f9ec3e49f96" />
 
 ## Ejecutar el proyecto
 
