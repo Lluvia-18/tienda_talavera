@@ -5,7 +5,6 @@ Aplicación Flutter de comercio electrónico para artesanías de Dolores Hidalgo
 **Autora:** Lluvia Villanueva 
 
 
-
 ## Funcionalidades
 
 - Catálogo de artesanías con búsqueda, categorías y filtro de productos AR.
@@ -18,27 +17,6 @@ Aplicación Flutter de comercio electrónico para artesanías de Dolores Hidalgo
 - Registro, inicio de sesión, bloqueo tras intentos fallidos, favoritos y perfil.
 - Visor 3D en emulador y realidad aumentada en teléfonos Android compatibles con ARCore.
 
-## Arquitectura
-
-```text
-lib/
-├── dominio/       # Reglas puras: dinero, carrito, tarjeta, checkout y contratos
-├── datos/         # Catálogo, almacenamiento, autenticación y pasarela simulada
-├── presentacion/  # Pantallas y ViewModels
-├── dependencias.dart
-└── main.dart
-```
-
-Las reglas de negocio permanecen separadas de Flutter y de los adaptadores. Esto permite probar dinero, inventario, seguridad, pagos y cuentas sin depender de la interfaz.
-
-## Resultado final
-
-| Grupo | Cobertura principal | Pruebas |
-| --- | --- | ---: |
-| Dominio | Dinero, producto, carrito, validadores y tarjeta | 24 |
-| Servicios | Pasarela, checkout, autenticación y seguridad | 22 |
-| ViewModels | Catálogo, carrito, sesión y pago | 14 |
-| **Total** |  | **60 aprobadas** |
 
 ## Desarrollo dirigido por pruebas
 
